@@ -1,1 +1,1 @@
-A footer?
+Be a nice person.
